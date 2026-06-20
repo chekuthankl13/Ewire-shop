@@ -1,0 +1,34 @@
+abstract class Failure {
+  final String error;
+
+  Failure({required this.error});
+}
+
+class ServerFailure extends Failure {
+  ServerFailure({required super.error});
+}
+
+class NetworkFailure extends Failure {
+  NetworkFailure({required super.error});
+}
+
+
+class AuthenticationFailure extends Failure {
+  AuthenticationFailure({required super.error});
+}
+
+class ExceptionFailure extends Failure {
+  ExceptionFailure({required super.error});
+}
+
+class NotFoundFailure extends Failure {
+  NotFoundFailure({required super.error});
+}
+
+//// Exceptions 
+
+class ServerException implements Exception {
+  final String error;
+
+  ServerException({required this.error});
+}
